@@ -1,0 +1,90 @@
+body{
+    font-family: 'Roboto', sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+
+button{
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+main{
+    width: 320px;
+    height: 100vh;
+    /* border: 1px solid red; */
+    box-shadow: 5px 0 10px rgba(0, 0, 0, 0.2);
+}
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 20px;
+}
+
+.header__buttons{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    /* background: none;
+    border: none;
+    cursor: pointer; */
+}
+
+.nav ul{
+    
+    /* justify-content: center; */
+    list-style: none;
+    text-decoration: none;
+    padding: 0px 20px;
+    /* margin: 20px; */
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.nav__link{
+    text-decoration: none;
+    list-style: none;
+    color: #1B1C21;
+    font-size: 16px;
+    /* line-height: 24px; */
+    padding: 10px 5px 10px;
+    /* border: 1px solid red; */
+    box-sizing: border-box;
+    border-left: 2px solid transparent;
+}
+
+ul li{
+    display: flex;
+    align-items: center;
+}
+.nav__link:hover{
+    border-left: 2px solid #41F6D7;
+}
+
+footer{
+    /* display: flex; */
+    position: absolute;
+    bottom: 0;
+    width: 320px;
+    /* height: 60px; */
+    /* border: 1px solid blue; */
+}
+.footer__buttons{
+    padding-left: 20px;
+}
+.footer__contacts{
+    padding-left: 25px;
+    /* display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px; */
+    /* border: 1px solid green; */
+}
+
+.footer__lang{
+    padding-left: 20px;
+}
