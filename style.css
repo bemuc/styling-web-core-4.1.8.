@@ -11,6 +11,9 @@ button{
 }
 
 main{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between; */
     width: 320px;
     height: 100vh;
     /* border: 1px solid red; */
@@ -38,7 +41,7 @@ header{
     /* justify-content: center; */
     list-style: none;
     text-decoration: none;
-    padding: 0px 20px;
+    padding: 0px 15px;
     /* margin: 20px; */
     display: flex;
     flex-direction: column;
@@ -67,7 +70,9 @@ ul li{
 
 footer{
     /* display: flex; */
-    position: absolute;
+    /* align-items:flex-start ; */
+    /* position: relative; */
+    margin-top: auto;
     bottom: 0;
     width: 320px;
     /* height: 60px; */
