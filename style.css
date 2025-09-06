@@ -10,14 +10,18 @@ button{
     cursor: pointer;
 }
 
-main{
+aside{
     display: flex;
     flex-direction: column;
     /* justify-content: space-between; */
     width: 320px;
     height: 100vh;
+    min-height:750px;
     /* border: 1px solid red; */
-    box-shadow: 5px 0 10px rgba(0, 0, 0, 0.2);
+    box-shadow: 16px 0px 52px 0px #0E185033,
+                -2px 0px 4px 0px #454F7E05;
+    /* box-shadow:  */
+
 }
 
 header{
@@ -35,7 +39,9 @@ header{
     border: none;
     cursor: pointer; */
 }
-
+.nav{
+    margin-left: 7px;
+}
 .nav ul{
     
     /* justify-content: center; */
@@ -82,7 +88,9 @@ footer{
     padding-left: 20px;
 }
 .footer__contacts{
-    padding-left: 25px;
+    padding-left: 20px;
+    
+    
     /* display: flex;
     align-items: center;
     justify-content: space-between;
@@ -90,6 +98,24 @@ footer{
     /* border: 1px solid green; */
 }
 
+.footer__email{
+    font-size: 16px;
+}
+
+.footer__number{
+    font-size: 24px;
+    font-family:'Roboto', sans-serif;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
 .footer__lang{
     padding-left: 20px;
+    margin-bottom: 20px;
+    
 }
+
+.footer__lang button{
+    font-size: 16px;
+}
+
